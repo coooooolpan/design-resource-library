@@ -9,7 +9,7 @@
 ## 按手头的问题找
 
 - 看真实 App 页面、找网站首屏，或者查一个控件叫什么。[界面参考](#界面参考) · [网页参考](#网页参考)
-- 找 Figma 区块，以及 React、SwiftUI 和 Angular 的组件与实现参考。[组件与实现](#组件与实现)
+- 找 Figma 区块，以及 React、SwiftUI 和 Angular 的组件与实现参考。[组件与实现](#组件与实现) · [前端工具](#前端工具)
 - 看个人站、作品集和设计实验。[设计师网站](#设计师网站)
 - 调加载、转场、微交互和声音。[动效与声音](#动效与声音)
 - 找图标、字体、渐变和纹理。[视觉资产](#视觉资产)
@@ -88,6 +88,17 @@
 | [affectUI · AI Answer](https://www.affectui.com/components/ai-answer) | 看 AI 回答怎么边生成边展示，也能参考来源卡片和后续提问的设计。 |
 | [React Bits · Silk](https://reactbits.dev/backgrounds/silk?preset=midnight&color=2a4bd7&speed=3.5&variation=3&ripple=1.7&interactionStrength=0.7&depth=0.35&sheen=0.75&glow=0.2&scale=0.3&wave=1.75) | 试试丝绸质感的动态背景，直达收藏时调好的 Midnight 参数。 |
 | [Bencho](https://bencho.dev/) | 找可以直接上手试的 React 交互组件和微动效。 |
+
+### 前端工具
+
+| 网站 | 简介 |
+| --- | --- |
+| [Uiverse](https://uiverse.io/) | 找可以复制进项目的开源按钮、卡片和加载动画。 |
+| [CodePen · Trending](https://codepen.io/trending) | 翻热门前端小样，找能直接运行的 CSS 和交互动效例子。 |
+| [Tailwind CSS](https://tailwindcss.com/) | 用工具类搭界面布局、间距和响应式样式。 |
+| [Unicorn Studio](https://www.unicorn.studio/dashboard) | 在可视化编辑器里做 WebGL 背景和互动效果。 |
+| [Aceternity UI](https://ui.aceternity.com/) | 找带动效的 React 首屏、卡片和背景组件。 |
+| [GSAP](https://gsap.com/) | 用 JavaScript 做时间轴动画、滚动联动和网页转场。 |
 
 ## 设计师网站
 

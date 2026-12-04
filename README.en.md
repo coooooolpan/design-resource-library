@@ -9,7 +9,7 @@ I keep my design bookmarks here. I reach for them when I’m laying out a screen
 ## Start with what you’re making
 
 - Study real app screens, look at website heroes, or put a name to a UI pattern. [UI references](#ui-references) · [Web references](#web-references)
-- Browse Figma blocks and component libraries for React, SwiftUI, and Angular. [Components and code](#components-and-code)
+- Browse Figma blocks and component libraries for React, SwiftUI, and Angular. [Components and code](#components-and-code) · [Frontend tools](#frontend-tools)
 - Browse personal sites, portfolios, and design experiments. [Designer websites](#designer-websites)
 - Work out how loading, transitions, and feedback should feel. [Motion and sound](#motion-and-sound)
 - Pick icons, type, gradients, and textures. [Visual assets](#visual-assets)
@@ -88,6 +88,17 @@ Open the repo in Codex or give your agent the relevant Markdown files. Tell it w
 | [affectUI · AI Answer](https://www.affectui.com/components/ai-answer) | Study streamed answers, source cards, and follow-up prompts. |
 | [React Bits · Silk](https://reactbits.dev/backgrounds/silk?preset=midnight&color=2a4bd7&speed=3.5&variation=3&ripple=1.7&interactionStrength=0.7&depth=0.35&sheen=0.75&glow=0.2&scale=0.3&wave=1.75) | Try the animated silk background with the saved Midnight settings. |
 | [Bencho](https://bencho.dev/) | Try interactive React components and microinteractions in the browser. |
+
+### Frontend tools
+
+| Website | What it’s good for |
+| --- | --- |
+| [Uiverse](https://uiverse.io/) | Find open-source buttons, cards, and loaders you can copy into a project. |
+| [CodePen · Trending](https://codepen.io/trending) | Browse trending demos for runnable CSS and interaction examples. |
+| [Tailwind CSS](https://tailwindcss.com/) | Build layouts, spacing, and responsive styles with utility classes. |
+| [Unicorn Studio](https://www.unicorn.studio/dashboard) | Create WebGL backgrounds and interactive effects in a visual editor. |
+| [Aceternity UI](https://ui.aceternity.com/) | Find animated React components for heroes, cards, and backgrounds. |
+| [GSAP](https://gsap.com/) | Build timeline animations, scroll effects, and page transitions in JavaScript. |
 
 ## Designer websites
 

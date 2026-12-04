@@ -31,3 +31,12 @@
 - 看 AI 回答怎么边生成边展示，也能参考来源卡片和后续提问的设计。 / Study streamed answers, source cards, and follow-up prompts. [affectUI · AI Answer](https://www.affectui.com/components/ai-answer)
 - 试试丝绸质感的动态背景，直达收藏时调好的 Midnight 参数。 / Try the animated silk background with the saved Midnight settings. [React Bits · Silk](https://reactbits.dev/backgrounds/silk?preset=midnight&color=2a4bd7&speed=3.5&variation=3&ripple=1.7&interactionStrength=0.7&depth=0.35&sheen=0.75&glow=0.2&scale=0.3&wave=1.75)
 - 找可以直接上手试的 React 交互组件和微动效。 / Try interactive React components and microinteractions in the browser. [Bencho](https://bencho.dev/)
+
+## 前端工具 · Frontend tools
+
+- 找可以复制进项目的开源按钮、卡片和加载动画。 / Find open-source buttons, cards, and loaders you can copy into a project. [Uiverse](https://uiverse.io/)
+- 翻热门前端小样，找能直接运行的 CSS 和交互动效例子。 / Browse trending demos for runnable CSS and interaction examples. [CodePen · Trending](https://codepen.io/trending)
+- 用工具类搭界面布局、间距和响应式样式。 / Build layouts, spacing, and responsive styles with utility classes. [Tailwind CSS](https://tailwindcss.com/)
+- 在可视化编辑器里做 WebGL 背景和互动效果。 / Create WebGL backgrounds and interactive effects in a visual editor. [Unicorn Studio](https://www.unicorn.studio/dashboard)
+- 找带动效的 React 首屏、卡片和背景组件。 / Find animated React components for heroes, cards, and backgrounds. [Aceternity UI](https://ui.aceternity.com/)
+- 用 JavaScript 做时间轴动画、滚动联动和网页转场。 / Build timeline animations, scroll effects, and page transitions in JavaScript. [GSAP](https://gsap.com/)
