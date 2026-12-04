@@ -8,7 +8,7 @@ I keep my design bookmarks here. I reach for them when I’m laying out a screen
 
 ## Start with what you’re making
 
-- Study real app screens, look at website heroes, or put a name to a UI pattern. [UI references](#ui-references)
+- Study real app screens, look at website heroes, or put a name to a UI pattern. [UI references](#ui-references) · [Web references](#web-references)
 - Browse Figma blocks and component libraries for React, SwiftUI, and Angular. [Components and code](#components-and-code)
 - Browse personal sites, portfolios, and design experiments. [Designer websites](#designer-websites)
 - Work out how loading, transitions, and feedback should feel. [Motion and sound](#motion-and-sound)
@@ -29,11 +29,27 @@ Open the repo in Codex or give your agent the relevant Markdown files. Tell it w
 | [Appinspo](https://appinspo.com/) | Browse mobile screens for composition and hierarchy. |
 | [Appllama](https://appllama.io/) | Compare screens from iOS apps during research. |
 | [Detail](https://detail.design/) | Find UI details worth looking at closely. |
-| [Recent](https://recent.design/) | Browse web design examples for layout and art direction. |
-| [The Internet Designs](https://www.theinternetdesigns.com/) | Look up heroes, landing pages, and other web examples. |
 | [Inspora](https://www.inspora.design/) | Browse a few visual directions before sketching. |
 | [NameThatUI](https://namethatui.com/) | Identify a UI element when you know what it looks like. |
 | [Dinil’s bookmarks](https://dinilth.vercel.app/vault/bookmarks) | Follow a design engineer’s own bookmark collection. |
+
+### Web references
+
+| Website | What it’s good for |
+| --- | --- |
+| [Recent](https://recent.design/) | Browse web design examples for layout and art direction. |
+| [The Internet Designs](https://www.theinternetdesigns.com/) | Look up heroes, landing pages, and other web examples. |
+| [Lusion Labs](https://lusion.co/projects/lusion_labs/) | See how a creative studio presents its interactive experiments on the web. |
+| [Craftwork · Curated Inspiration](https://craftwork.design/inspiration/websites) | Browse curated websites for layout and art direction before sketching. |
+| [Land-book](https://land-book.com/) | Compare landing pages and layouts across similar projects. |
+| [Awwwards](https://www.awwwards.com/) | Study how award-winning sites use visuals, motion, and interaction to tell a story. |
+| [Siteinspire](https://www.siteinspire.com/) | Find website examples by style or site type. |
+| [Supahero](https://supahero.io/) | Compare how website heroes arrange headlines, imagery, and buttons. |
+| [Bento Grids](https://bentogrids.com/) | Explore how bento layouts use card sizes to show what matters most. |
+| [H1 Gallery](https://h1gallery.com/) | See how other sites open when you’re writing a landing page headline. |
+| [CTA.gallery](https://www.cta.gallery/) | Find examples of CTA copy, styling, and placement. |
+| [21st.dev · Community Components](https://21st.dev/community/components) | Jump to live React and Next.js components for sections you can build with. |
+| [Details.so](https://www.details.so/inspo) | Browse by page section to study heroes, feature blocks, and pricing. |
 
 ## Components and code
 

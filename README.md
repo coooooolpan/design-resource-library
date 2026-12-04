@@ -8,7 +8,7 @@
 
 ## 按手头的问题找
 
-- 看真实 App 页面、找网站首屏，或者查一个控件叫什么。[界面参考](#界面参考)
+- 看真实 App 页面、找网站首屏，或者查一个控件叫什么。[界面参考](#界面参考) · [网页参考](#网页参考)
 - 找 Figma 区块，以及 React、SwiftUI 和 Angular 的组件与实现参考。[组件与实现](#组件与实现)
 - 看个人站、作品集和设计实验。[设计师网站](#设计师网站)
 - 调加载、转场、微交互和声音。[动效与声音](#动效与声音)
@@ -29,11 +29,27 @@
 | [Appinspo](https://appinspo.com/) | 翻移动端的界面样例，找构图和信息层级。 |
 | [Appllama](https://appllama.io/) | 看 iOS 产品界面，做同类页面调研时横向比较。 |
 | [Detail](https://detail.design/) | 找能放大看细节的界面案例。 |
-| [Recent](https://recent.design/) | 翻网页设计案例，找版式和视觉方向。 |
-| [The Internet Designs](https://www.theinternetdesigns.com/) | 找首屏、落地页和其他网页案例。 |
 | [Inspora](https://www.inspora.design/) | 起稿前多看几种界面表现。 |
 | [NameThatUI](https://namethatui.com/) | 知道控件长什么样却叫不出名字时，从这里找术语。 |
 | [Dinil’s bookmarks](https://dinilth.vercel.app/vault/bookmarks) | 顺着另一位设计工程师的收藏继续找。 |
+
+### 网页参考
+
+| 网站 | 简介 |
+| --- | --- |
+| [Recent](https://recent.design/) | 翻网页设计案例，找版式和视觉方向。 |
+| [The Internet Designs](https://www.theinternetdesigns.com/) | 找首屏、落地页和其他网页案例。 |
+| [Lusion Labs](https://lusion.co/projects/lusion_labs/) | 看创意工作室怎么在网页上展示它的互动实验。 |
+| [Craftwork · Curated Inspiration](https://craftwork.design/inspiration/websites) | 翻精选网站，起稿前找版式和视觉方向。 |
+| [Land-book](https://land-book.com/) | 找落地页和网站版式参考，比较同类项目怎么排。 |
+| [Awwwards](https://www.awwwards.com/) | 看获奖网站怎么用视觉、动效和交互讲故事。 |
+| [Siteinspire](https://www.siteinspire.com/) | 按风格或站点类型找网页参考。 |
+| [Supahero](https://supahero.io/) | 专门看网站首屏，比较标题、配图和按钮怎么排。 |
+| [Bento Grids](https://bentogrids.com/) | 看便当格布局怎么安排卡片大小和内容优先级。 |
+| [H1 Gallery](https://h1gallery.com/) | 写落地页主标题时，翻翻别的网站怎么开场。 |
+| [CTA.gallery](https://www.cta.gallery/) | 找行动按钮和转化区块的文案、样式和位置参考。 |
+| [21st.dev · 社区组件](https://21st.dev/community/components) | 直达可预览的 React 和 Next.js 社区组件，找能落地的网页区块。 |
+| [Details.so](https://www.details.so/inspo) | 按网页区块找案例，细看首屏、功能介绍和定价区怎么做。 |
 
 ## 组件与实现
 
