@@ -1,0 +1,17 @@
+# 设计师网站 · Designer websites
+
+- 看独立金融产品 Fey 加入 Wealthsimple 的公开公告。 / Read how the independent finance product Fey announced its move to Wealthsimple. [Fey](https://fey.com/)
+- 翻 Jacky Zhao 的写作和笔记，看看个人知识怎么在网页上串起来。 / Browse Jacky Zhao’s writing and see how a personal knowledge garden is organized. [jzhao.xyz](https://jzhao.xyz/)
+- 找能试用的网页交互动效和配套 Skill。 / Try web interaction experiments and browse the skills that go with them. [Arlan’s Vault](https://design.how/vault)
+- 看 Ana Malai 的品牌和动态视觉作品，也能翻她的实验项目。 / Explore Ana Malai’s brand, motion, and experimental design work. [Ana Malai](https://www.anainsomnia.com/home)
+- 看实验工作室怎么用物件、故事和网页展示新作。 / See how an experimental studio presents new releases through objects, stories, and the web. [igochi studio](https://www.igochi.studio/)
+- 翻产品设计、原型和着色器小实验。 / Browse product design, prototypes, and shader experiments. [Noman Ijaz](https://iamnoman.com/)
+- 从个人主页了解设计经历，顺路找 cmdk、Agentation 等开源工具。 / Read Benji Taylor’s design background and find open-source tools such as cmdk and Agentation. [Benji Taylor](https://benji.org/)
+- 在桌面式文件夹里翻工作室的项目、产品和短片。 / Browse the studio’s projects, products, and reel through a desktop-style interface. [Internet](https://internetlabs.co/)
+- 看 Jc 的个人站，参考页面构成和作品入口。 / Browse Jc’s personal site for layout and ways to present work. [Jc](https://www.jackcring.com/)
+- 翻 Raphael 的设计工程项目、动效实验和文章。 / Browse Raphael’s design engineering projects, motion experiments, and writing. [Raphael Salaja](https://www.raphaelsalaja.com/)
+- 从人工精选的作品集目录找灵感，比较个人站怎么组织内容。 / Compare how designers organize their work in a curated portfolio directory. [perfolios.](https://directoryyy.com/)
+- 看 Oleksii Besida 的交互设计作品，找界面细节的参考。 / Explore Oleksii Besida’s interaction design work for UI details. [Oleksii Besida](https://olek.si/)
+- 看着色器、动效组件和设计工程实验。 / Explore shader experiments, motion components, and design engineering work. [Jakub Antalik](https://jakubantalik.com/)
+- 找可以给 Agent 用的设计系统和界面风格参考。 / Find design systems and interface styles you can give to an agent. [Design systems for agents](https://design.how/)
+- 翻 Nick Pyl 的个人作品和交互实验。 / Browse Nick Pyl’s personal work and interaction experiments. [Nick Pyl](https://nickpyl.space/)

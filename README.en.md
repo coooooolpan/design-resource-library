@@ -9,7 +9,8 @@ I keep my design bookmarks here. I reach for them when I’m laying out a screen
 ## Start with what you’re making
 
 - Study real app screens, look at website heroes, or put a name to a UI pattern. [UI references](#ui-references)
-- Find Figma resources and components for React or SwiftUI. [Components and code](#components-and-code)
+- Browse Figma blocks and component libraries for React, SwiftUI, and Angular. [Components and code](#components-and-code)
+- Browse personal sites, portfolios, and design experiments. [Designer websites](#designer-websites)
 - Work out how loading, transitions, and feedback should feel. [Motion and sound](#motion-and-sound)
 - Pick icons, type, gradients, and textures. [Visual assets](#visual-assets)
 - Give an agent design references or explore ways to turn a design into code. [AI and design engineering](#ai-and-design-engineering)
@@ -48,6 +49,49 @@ Open the repo in Codex or give your agent the relevant Markdown files. Tell it w
 | [Canvas UI](https://canvasui.dev/) | Start a WebGL or Canvas experiment with a working example. |
 | [liquid-dom](https://github.com/AndrewPrifer/liquid-dom) | Look at a liquid-glass implementation for the web. |
 | [Drawesome](https://benji.org/drawesome) | Add brushes, annotation, and export to a React project. |
+
+### Component libraries
+
+| Website | What it’s good for |
+| --- | --- |
+| [shadcn/ui](https://ui.shadcn.com/) | Pick React components and blocks you can copy into your project. |
+| [coss ui](https://coss.com/ui/docs) | Look up React components and examples for forms and controls. |
+| [Origin UI for Angular](https://www.originui-ng.com/) | Find Angular components built with Tailwind CSS and RadixNG. |
+| [HeroUI v3](https://heroui.com/) | Find customizable React controls for forms and navigation. |
+| [shadcn.io](https://www.shadcn.io/) | Give agents shadcn-compatible React components, blocks, and templates. |
+| [Shadcn UI Blocks](https://www.shadcnui-blocks.com/) | Find shadcn/ui blocks to assemble a web page. |
+| [Oxygen UI](https://oxygen-ui.vercel.app/) | Preview a component library focused on spring motion and glass effects. |
+| [VChart](https://visactor.io/vchart) | Find interactive charts for dashboards across platforms. |
+| [AIcss](https://www.aicss.dev/) | Find reusable UI components for agent-built interfaces. |
+| [ReUI](https://reui.io/) | Browse shadcn-compatible components, blocks, and templates. |
+| [Fluid Functionalism · InputGroup](https://www.fluidfunctionalism.com/docs/input-group) | See how an input can combine icons, buttons, and affixes. |
+| [Beautiful UI](https://www.beautifului.dev/) | Find AI UI components for thinking, loading, and answer states. |
+| [interior.dev](https://www.interior.dev/) | Add loading, confirmation, and state-change microinteractions to React controls. |
+| [BoardUI](https://www.boardui.com/) | Find layouts and components for a React dashboard. |
+| [OpenUI](https://www.openui.com/) | See how one generative UI spec can render across frontend frameworks. |
+| [affectUI · AI Answer](https://www.affectui.com/components/ai-answer) | Study streamed answers, source cards, and follow-up prompts. |
+| [React Bits · Silk](https://reactbits.dev/backgrounds/silk?preset=midnight&color=2a4bd7&speed=3.5&variation=3&ripple=1.7&interactionStrength=0.7&depth=0.35&sheen=0.75&glow=0.2&scale=0.3&wave=1.75) | Try the animated silk background with the saved Midnight settings. |
+| [Bencho](https://bencho.dev/) | Try interactive React components and microinteractions in the browser. |
+
+## Designer websites
+
+| Website | What it’s good for |
+| --- | --- |
+| [Fey](https://fey.com/) | Read how the independent finance product Fey announced its move to Wealthsimple. |
+| [jzhao.xyz](https://jzhao.xyz/) | Browse Jacky Zhao’s writing and see how a personal knowledge garden is organized. |
+| [Arlan’s Vault](https://design.how/vault) | Try web interaction experiments and browse the skills that go with them. |
+| [Ana Malai](https://www.anainsomnia.com/home) | Explore Ana Malai’s brand, motion, and experimental design work. |
+| [igochi studio](https://www.igochi.studio/) | See how an experimental studio presents new releases through objects, stories, and the web. |
+| [Noman Ijaz](https://iamnoman.com/) | Browse product design, prototypes, and shader experiments. |
+| [Benji Taylor](https://benji.org/) | Read Benji Taylor’s design background and find open-source tools such as cmdk and Agentation. |
+| [Internet](https://internetlabs.co/) | Browse the studio’s projects, products, and reel through a desktop-style interface. |
+| [Jc](https://www.jackcring.com/) | Browse Jc’s personal site for layout and ways to present work. |
+| [Raphael Salaja](https://www.raphaelsalaja.com/) | Browse Raphael’s design engineering projects, motion experiments, and writing. |
+| [perfolios.](https://directoryyy.com/) | Compare how designers organize their work in a curated portfolio directory. |
+| [Oleksii Besida](https://olek.si/) | Explore Oleksii Besida’s interaction design work for UI details. |
+| [Jakub Antalik](https://jakubantalik.com/) | Explore shader experiments, motion components, and design engineering work. |
+| [Design systems for agents](https://design.how/) | Find design systems and interface styles you can give to an agent. |
+| [Nick Pyl](https://nickpyl.space/) | Browse Nick Pyl’s personal work and interaction experiments. |
 
 ## Motion and sound
 

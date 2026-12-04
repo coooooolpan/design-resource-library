@@ -9,7 +9,8 @@
 ## 按手头的问题找
 
 - 看真实 App 页面、找网站首屏，或者查一个控件叫什么。[界面参考](#界面参考)
-- 找能用进稿子或项目里的 Figma 资源、React 和 SwiftUI 组件。[组件与实现](#组件与实现)
+- 找 Figma 区块，以及 React、SwiftUI 和 Angular 的组件与实现参考。[组件与实现](#组件与实现)
+- 看个人站、作品集和设计实验。[设计师网站](#设计师网站)
 - 调加载、转场、微交互和声音。[动效与声音](#动效与声音)
 - 找图标、字体、渐变和纹理。[视觉资产](#视觉资产)
 - 给 Agent 找设计参考，或试试怎么把设计接到代码里。[AI 与设计工程](#ai-与设计工程)
@@ -48,6 +49,49 @@
 | [Canvas UI](https://canvasui.dev/) | 做 WebGL 或 Canvas 视觉时，先找个能运行的例子。 |
 | [liquid-dom](https://github.com/AndrewPrifer/liquid-dom) | 看网页上的液态玻璃效果怎么实现。 |
 | [Drawesome](https://benji.org/drawesome) | 给 React 项目加画笔、标注和导出。 |
+
+### 组件库
+
+| 网站 | 简介 |
+| --- | --- |
+| [shadcn/ui](https://ui.shadcn.com/) | 挑 React 组件和页面区块，直接把源码放进项目。 |
+| [coss ui](https://coss.com/ui/docs) | 查 React 组件的用法和示例，搭表单和控件时用得上。 |
+| [Origin UI for Angular](https://www.originui-ng.com/) | 给 Angular 项目找基于 Tailwind CSS 和 RadixNG 的组件。 |
+| [HeroUI v3](https://heroui.com/) | 找可定制的 React 基础控件，省下从头写表单和导航的时间。 |
+| [shadcn.io](https://www.shadcn.io/) | 给 Agent 找兼容 shadcn/ui 的 React 组件、区块和模板。 |
+| [Shadcn UI Blocks](https://www.shadcnui-blocks.com/) | 找能直接拿来拼网页的 shadcn/ui 区块。 |
+| [Oxygen UI](https://oxygen-ui.vercel.app/) | 看侧重弹性动效和玻璃材质的组件库预告。 |
+| [VChart](https://visactor.io/vchart) | 给跨端数据看板找可交互的图表。 |
+| [AIcss](https://www.aicss.dev/) | 给 Agent 生成界面时提供一套可复用的组件。 |
+| [ReUI](https://reui.io/) | 找兼容 shadcn/ui 的组件、页面区块和模板。 |
+| [Fluid Functionalism · InputGroup](https://www.fluidfunctionalism.com/docs/input-group) | 看输入框怎么组合图标、按钮和前后缀。 |
+| [Beautiful UI](https://www.beautifului.dev/) | 找 AI 界面的思考、加载和回答状态组件。 |
+| [interior.dev](https://www.interior.dev/) | 给 React 控件加等待、确认和状态切换的动效。 |
+| [BoardUI](https://www.boardui.com/) | 搭 React 数据看板时找现成的布局和组件。 |
+| [OpenUI](https://www.openui.com/) | 看同一份生成式 UI 描述怎么在不同前端框架里渲染。 |
+| [affectUI · AI Answer](https://www.affectui.com/components/ai-answer) | 看 AI 回答怎么边生成边展示，也能参考来源卡片和后续提问的设计。 |
+| [React Bits · Silk](https://reactbits.dev/backgrounds/silk?preset=midnight&color=2a4bd7&speed=3.5&variation=3&ripple=1.7&interactionStrength=0.7&depth=0.35&sheen=0.75&glow=0.2&scale=0.3&wave=1.75) | 试试丝绸质感的动态背景，直达收藏时调好的 Midnight 参数。 |
+| [Bencho](https://bencho.dev/) | 找可以直接上手试的 React 交互组件和微动效。 |
+
+## 设计师网站
+
+| 网站 | 简介 |
+| --- | --- |
+| [Fey](https://fey.com/) | 看独立金融产品 Fey 加入 Wealthsimple 的公开公告。 |
+| [jzhao.xyz](https://jzhao.xyz/) | 翻 Jacky Zhao 的写作和笔记，看看个人知识怎么在网页上串起来。 |
+| [Arlan’s Vault](https://design.how/vault) | 找能试用的网页交互动效和配套 Skill。 |
+| [Ana Malai](https://www.anainsomnia.com/home) | 看 Ana Malai 的品牌和动态视觉作品，也能翻她的实验项目。 |
+| [igochi studio](https://www.igochi.studio/) | 看实验工作室怎么用物件、故事和网页展示新作。 |
+| [Noman Ijaz](https://iamnoman.com/) | 翻产品设计、原型和着色器小实验。 |
+| [Benji Taylor](https://benji.org/) | 从个人主页了解设计经历，顺路找 cmdk、Agentation 等开源工具。 |
+| [Internet](https://internetlabs.co/) | 在桌面式文件夹里翻工作室的项目、产品和短片。 |
+| [Jc](https://www.jackcring.com/) | 看 Jc 的个人站，参考页面构成和作品入口。 |
+| [Raphael Salaja](https://www.raphaelsalaja.com/) | 翻 Raphael 的设计工程项目、动效实验和文章。 |
+| [perfolios.](https://directoryyy.com/) | 从人工精选的作品集目录找灵感，比较个人站怎么组织内容。 |
+| [Oleksii Besida](https://olek.si/) | 看 Oleksii Besida 的交互设计作品，找界面细节的参考。 |
+| [Jakub Antalik](https://jakubantalik.com/) | 看着色器、动效组件和设计工程实验。 |
+| [Design systems for agents](https://design.how/) | 找可以给 Agent 用的设计系统和界面风格参考。 |
+| [Nick Pyl](https://nickpyl.space/) | 翻 Nick Pyl 的个人作品和交互实验。 |
 
 ## 动效与声音
 
